@@ -1,3 +1,9 @@
+.box button {
+  visibility: hidden;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
 body {
   background-color:#ebebe8;
   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -38,4 +44,31 @@ footer {
   position: fixed;
   left: 30px;
   bottom: 20px;
+}
+
+.box {
+  border-width: 5px;
+  font-size: 200%;
+  
+}
+
+.div-box {
+  font-size: 40%;
+  color: white;
+  background-color: grey;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.box button:hover {
+  transform: rotate(3deg) scale(1.1);
+}
+
+.box button:active {
+  transform: scale(0.8)
+}
+
+img {
+  visibility: visible;
 }
